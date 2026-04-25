@@ -244,7 +244,7 @@ void taskAlarm(void *pvParameters) {
     alarm_sensor = anySensorAlarm;
     xSemaphoreGive(alarmMutex);
 
-    vTaskDelay(pdMS_TO_TICKS(1000));
+    vTaskDelay(pdMS_TO_TICKS(1000)); // aba abaaaaaa
   } 
 }
 
